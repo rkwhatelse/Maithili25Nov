@@ -12,14 +12,14 @@ No build step, no framework: everything is in `index.html` (inline CSS + JS) plu
 Keep changes small and only touch what was asked.
 
 ## Current event
-One live **90-minute** session on **Sunday 29 Nov 2026, 11:00 AM IST** (hero card shows "29 Nov | Sunday") (Zoom, Marathi + English).
+One live **90-minute** session on **Sunday 6 Dec 2026, 11:00 AM IST** (hero card shows "6 Dec | Sunday") (Zoom, Marathi + English).
 The format changed from 2 days to 1 day: never reintroduce "2-Day", "Day 1 / Day 2" or "both days".
 When the date/time changes, also update the JSON-LD `startDate`, the FAQ "What is the Prana Shakti Reset?"
-(visible + JSON-LD) and the sticky-bar tip `'29 Nov · 11:00 AM IST · 90 mins'`.
+(visible + JSON-LD) and the sticky-bar tip `'6 Dec · Sunday · 11:00 AM IST'`.
 
 ## Quick edits (most common)
 All at the bottom of `index.html` in `const CONFIG = {...}`:
-- `date` → shown in hero "Date" card, e.g. `"29 Nov | Sunday"` (also update the static fallback text in the hero card)
+- `date` → shown in hero "Date" card, e.g. `"6 Dec | Sunday"` (also update the static fallback text in the hero card)
 - `time` → hero "Time" card, e.g. `"11:00 AM IST"`
 - `paymentLink` → every button (currently TagMango `https://learn.divinehealhealth.com/l/645b4dbd8e`)
 
